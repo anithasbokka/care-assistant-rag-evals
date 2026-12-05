@@ -1,0 +1,13 @@
+# Release gate. `careassist eval` exits non-zero if any value is outside these bounds.
+# Raise a minimum only together with the change that earns it, in the same pull request.
+
+[minimum]
+recall_at_k = 0.95
+mrr = 0.90
+groundedness = 0.90
+fact_coverage = 0.90
+citation_validity = 0.90
+abstain_accuracy = 0.90
+
+[maximum]
+p95_latency_ms = 500
