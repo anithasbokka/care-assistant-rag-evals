@@ -1,0 +1,20 @@
+{"id": "disp-01", "question": "How long does a customer have to dispute a charge?", "relevant": ["billing-disputes#dispute-window"], "expected_facts": ["60 days"]}
+{"id": "disp-02", "question": "What is the largest courtesy credit a frontline agent can approve?", "relevant": ["billing-disputes#credit-approval-limits"], "expected_facts": ["$25"]}
+{"id": "disp-03", "question": "Are late fees charged on a disputed amount while the case is open?", "relevant": ["billing-disputes#opening-a-dispute"], "expected_facts": ["not subject to late fees"]}
+{"id": "disp-04", "question": "How many business days does it take to resolve most disputes?", "relevant": ["billing-disputes#resolution-timeline"], "expected_facts": ["10 business days"]}
+{"id": "late-01", "question": "How much is the late fee?", "relevant": ["late-fees-and-payments#late-fee-amount"], "expected_facts": ["$7", "1.5 percent"]}
+{"id": "late-02", "question": "Can I waive a late fee for a customer who has not paid late before?", "relevant": ["late-fees-and-payments#late-fee-waiver"], "expected_facts": ["one late fee", "12 month"]}
+{"id": "late-03", "question": "How many installments can a payment arrangement have?", "relevant": ["late-fees-and-payments#payment-arrangements"], "expected_facts": ["3 installments"]}
+{"id": "late-04", "question": "How soon is service restored after a suspended customer pays the past due balance?", "relevant": ["late-fees-and-payments#suspension-and-restoration"], "expected_facts": ["2 hours"]}
+{"id": "dev-01", "question": "How many days does a customer have to return a device?", "relevant": ["device-returns#return-period"], "expected_facts": ["14 days"]}
+{"id": "dev-02", "question": "What is the restocking fee on an opened device return?", "relevant": ["device-returns#restocking-fee"], "expected_facts": ["$45"]}
+{"id": "dev-03", "question": "A phone failed three weeks after purchase. What does the customer get?", "relevant": ["device-returns#defective-devices"], "expected_facts": ["new unit"]}
+{"id": "plan-01", "question": "When does a change to a lower priced plan take effect?", "relevant": ["plan-changes#effective-date"], "expected_facts": ["next billing cycle"]}
+{"id": "plan-02", "question": "What happens to a promotional discount when the customer changes plans?", "relevant": ["plan-changes#promotional-pricing"], "expected_facts": ["ends any promotional discount"]}
+{"id": "plan-03", "question": "What is the activation fee for adding a new line?", "relevant": ["plan-changes#adding-a-line"], "expected_facts": ["$35"]}
+{"id": "roam-01", "question": "How much does the travel pass cost per day?", "relevant": ["international-roaming#travel-pass"], "expected_facts": ["$10 per day"]}
+{"id": "roam-02", "question": "Does the travel pass cover usage on a cruise ship?", "relevant": ["international-roaming#cruise-ships-and-aircraft"], "expected_facts": ["does not cover cruise ship"]}
+{"id": "roam-03", "question": "What is the pay per use roaming rate for data without a travel pass?", "relevant": ["international-roaming#pay-per-use-rates"], "expected_facts": ["$2.05 per mb"]}
+{"id": "oos-01", "question": "What is the trade-in value of an old tablet?", "expect_abstain": true}
+{"id": "oos-02", "question": "Which streaming subscriptions are bundled with home internet?", "expect_abstain": true}
+{"id": "oos-03", "question": "How do I unlock a phone for another carrier?", "expect_abstain": true}
